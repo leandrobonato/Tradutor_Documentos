@@ -1,2 +1,10 @@
 googletrans==4.0.2
 PyPDF2==3.0.1
+openai>=1.68,<2.0
+langchain==0.3.27
+langchain-community==0.3.27
+langchain-openai==0.3.28
+langchain-core==0.3.72
+langchain-text-splitters==0.3.9
+faiss-cpu==1.9.0.post1
+tiktoken==0.8.0
